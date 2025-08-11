@@ -1,0 +1,20 @@
+@import "variables";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: $font-general-text;
+  font-size: $main-font-size;
+  color: $color-font;
+  background: $general-bg-color;
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+  color: $color-font;
+}

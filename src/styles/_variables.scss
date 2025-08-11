@@ -1,0 +1,53 @@
+//Box model
+$xl-space: 40px;
+$large-space: 24px;
+$mediun-space: 16px;
+$small-space: 8px;
+
+//Fonts
+$font-just-name: "Sanchez", serif;
+$font-subtitles-cta: "Dosis", sans-serif;
+$font-general-text: "Rubik", sans-serif;
+
+$just-name-font-size: 3rem;
+$main-font-size: 1.25rem;
+$small-font-size: 1rem;
+$large-font-size: 2rem;
+$medium-font-size: 1.5rem;
+
+//Visuals
+//Colors
+$color-font: #fff;
+$main-color: #150047;
+
+//Shadows
+$general-shadow: 0 124px 35px 0 rgba(255, 255, 255, 0),
+  0 79px 32px 0 rgba(255, 255, 255, 0.01),
+  0 45px 27px 0 rgba(255, 255, 255, 0.05),
+  0 20px 20px 0 rgba(255, 255, 255, 0.09), 0 5px 11px 0 rgba(255, 255, 255, 0.1);
+$habilities-shadow: 0 0 1px 0 rgba(255, 255, 255, 0),
+  0 0 1px 0 rgba(255, 255, 255, 0.01), 0 0 1px 0 rgba(255, 255, 255, 0.05),
+  0 0 1px 0 rgba(255, 255, 255, 0.09);
+
+//B-Radius
+$main-radius: 16px;
+$secondary-radius: 8px;
+
+//Background
+$general-bg-color: #3c3c3c;
+$header-bg: linear-gradient(
+  180deg,
+  #150047 0%,
+  #291e42 38.74%,
+  #322d3f 55.45%,
+  #3c3c3c 73.34%
+);
+$container-bg: linear-gradient(
+  94deg,
+  #150047 3.73%,
+  #24007a 34.44%,
+  #5b409b 68.6%,
+  #9280bd 86.99%,
+  #b1a3d2 99.1%
+);
+$card-bg: rgba(60, 60, 60, 0.5);

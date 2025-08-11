@@ -1,0 +1,46 @@
+@import "../../styles/variables";
+
+header {
+  width: 100%;
+  border-radius: 0 0 $main-radius $main-radius;
+
+  background: $header-bg;
+  box-shadow: $general-shadow;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+  padding: 32px $xl-space 0;
+}
+
+.header__profile-presentation-container {
+  display: flex;
+
+  padding-left: $xl-space;
+  justify-content: space-between;
+  // flex-direction: ;
+}
+
+.header__name-cta {
+  padding-top: $xl-space;
+}
+
+.header__profile-photo-container {
+  position: relative;
+}
+
+.header__profile-photo {
+  position: absolute;
+  bottom: 0;
+}
+
+.header__profile-photo--elipse {
+  width: 300px;
+}
+
+.header__profile-photo {
+  width: 300px;
+}
